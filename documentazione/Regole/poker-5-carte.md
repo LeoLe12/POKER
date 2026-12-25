@@ -13,7 +13,7 @@ L'obiettivo di ogni mano è vincere il **piatto** (*pot*) in uno dei due modi se
 
 - **Mazzo**: **52 carte francesi standard** (dal `2` all'`A`, senza Jolly), mescolato prima di ogni mano.
 - **Giocatori**: da **2** a **6** giocatori (massimo consigliato 6 per limitare l'esaurimento del mazzo durante il cambio carte).
-- **Gerarchia delle mani**: gerarchia standard internazionale descritta in [Gerarchia standard delle mani](./README.md#gerarchia-standard-delle-mani-di-poker-5-carte) (Scala Reale > Scala Colore > Poker > **Full** > **Colore** > Scala > Tris > Doppia Coppia > Coppia > Carta Alta).
+- **Gerarchia delle mani**: gerarchia standard internazionale descritta in [Gerarchia standard delle mani](../README.md#gerarchia-standard-delle-mani-di-poker-5-carte) (Scala Reale > Scala Colore > Poker > **Full** > **Colore** > Scala > Tris > Doppia Coppia > Coppia > Carta Alta).
 - **Struttura di puntata**: **No-Limit** (default dell'app; opzionalmente configurabile in *Pot-Limit* o *Fixed-Limit* in lobby).
 
 ---
@@ -72,7 +72,7 @@ Con 5 o 6 giocatori e molti cambi, il mazzo residuo può esaurirsi prima del ter
 
 ### Fase 4 — Showdown
 - I giocatori ancora in gioco rivelano le proprie 5 carte.
-- Vince la mano più alta secondo la [gerarchia standard a 5 carte](./README.md#gerarchia-standard-delle-mani-di-poker-5-carte).
+- Vince la mano più alta secondo la [gerarchia standard a 5 carte](../README.md#gerarchia-standard-delle-mani-di-poker-5-carte).
 
 ---
 

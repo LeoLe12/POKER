@@ -124,7 +124,7 @@ Quando un giocatore va **All-in** con uno stack inferiore a quello degli avversa
 ## 7. Showdown, ordine di rivelazione e Split Pot
 
 ### Valutazione della mano
-Ogni giocatore rimasto costruisce automaticamente la **combinazione più alta da 5 carte** scegliendo tra le **7 carte disponibili** (2 proprie + 5 del board), secondo la [gerarchia standard delle mani](./README.md#gerarchia-standard-delle-mani-di-poker-5-carte).
+Ogni giocatore rimasto costruisce automaticamente la **combinazione più alta da 5 carte** scegliendo tra le **7 carte disponibili** (2 proprie + 5 del board), secondo la [gerarchia standard delle mani](../README.md#gerarchia-standard-delle-mani-di-poker-5-carte).
 
 ### Ordine di rivelazione delle carte
 1. Se c'è stata una puntata o un rilancio al **River**, mostra per primo l'**ultimo aggressore** (l'ultimo giocatore ad aver fatto *Bet* o *Raise* al River), poi si prosegue in senso orario.

@@ -1,12 +1,22 @@
-# Rule Book — App Poker Multi-Variante
+# Documentazione — App Poker Multi-Variante
 
-Questa cartella raccoglie il regolamento ufficiale delle tre varianti di poker supportate dall'applicazione. Ogni documento è strutturato sia come guida di riferimento per i giocatori, sia come specifica chiara e priva di ambiguità per l'implementazione della logica di gioco (fasi, confronti tra mani, casi limite e parametri configurabili).
+Questa cartella raccoglie tutta la documentazione di progetto dell'applicazione **POKER Multi-Variante**, organizzata in due aree: il **Rule Book** ufficiale delle tre varianti (`Regole/`) e le specifiche tecniche e di design (`Architettura/`).
 
-## Indice dei regolamenti
+Ogni documento è strutturato sia come guida di riferimento per i giocatori e il team, sia come specifica chiara e priva di ambiguità per l'implementazione.
 
-1. [**No-Limit Texas Hold'em**](./texas-holdem.md) — Modalità Cash Game e Torneo (con aumento progressivo dei bui).
-2. [**Poker a 5 Carte (Five-Card Draw)**](./poker-5-carte.md) — Variante internazionale con mazzo da 52 carte e gerarchia standard (Full > Colore).
-3. [**Poker Polacco (Dubito)**](./poker-polacco.md) — Gioco di bluff e deduzione a eliminazione con mazzo da 52 carte, a partire da 1 carta a testa.
+---
+
+## Indice dei documenti
+
+### 1. Regole (`./Regole/`)
+1. [**No-Limit Texas Hold'em**](./Regole/texas-holdem.md) — Modalità Cash Game e Torneo (con aumento progressivo dei bui).
+2. [**Poker a 5 Carte (Five-Card Draw)**](./Regole/poker-5-carte.md) — Variante internazionale con mazzo da 52 carte e gerarchia standard (Full > Colore).
+3. [**Poker Polacco (Dubito)**](./Regole/poker-polacco.md) — Gioco di bluff e deduzione a eliminazione con mazzo da 52 carte, a partire da 1 carta a testa.
+
+### 2. Architettura (`./Architettura/`)
+1. [**Tecnologia**](./Architettura/tecnologia.md) — Stack tecnico consigliato (Flutter, Dart, pacchetto `poker_engine`, backend WebSocket, testing e CI/CD).
+2. [**Architettura APP**](./Architettura/architettura-app.md) — Organizzazione monorepo, motore di gioco condiviso, multiplayer autorevole e IA dei bot.
+3. [**Design**](./Architettura/design.md) — Identità visiva, palette colori, flusso di navigazione e concept UI/UX delle pagine e dei tavoli.
 
 ---
 
@@ -40,7 +50,7 @@ Tutte e tre le varianti utilizzano un mazzo francese standard da **52 carte** (s
 
 ## Gerarchia standard delle mani di poker (5 carte)
 
-Questa classifica si applica integralmente al **Texas Hold'em** e al **Poker a 5 Carte (Five-Card Draw)**. Per il **Poker Polacco** consultare la sezione dedicata nel rispettivo regolamento.
+Questa classifica si applica integralmente al **Texas Hold'em** e al **Poker a 5 Carte (Five-Card Draw)**. Per il **Poker Polacco** consultare la sezione dedicata nel [rispettivo regolamento](./Regole/poker-polacco.md).
 
 Dalla combinazione più forte (1) alla più debole (10):
 
